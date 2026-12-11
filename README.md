@@ -22,4 +22,4 @@ métier industrielle (calcul de contraintes mécaniques) en environnement entrep
 | [Portfolio](https://john7440.github.io/portfolio-showcase/) | Portfolio interactif : un voyage en train à travers les Alpes | HTML, CSS, JavaScript |
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/jonathan-maier-2570b1455/) · [Portfolio](https://john7440.github.io/portfolio-showcase/)
+[LinkedIn](https://www.linkedin.com/in/jonathan-maier-dev/) · [Portfolio](https://john7440.github.io/portfolio-showcase/)
